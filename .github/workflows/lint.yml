@@ -16,3 +16,9 @@ jobs:
         with: 
           python-version: '3.13'  
           cache: 'pip'
+          
+      - name: Install lint dependencies
+        run: pip install ruff
+        
+      - name: Check file for linting
+        run: ruff check .
